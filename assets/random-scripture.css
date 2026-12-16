@@ -1,0 +1,41 @@
+/* Random Scripture: a verse in the site's own fonts and colours. */
+.random-scripture {
+	margin-block: 1.5em;
+}
+
+.random-scripture .random-scripture__quote {
+	margin: 0;
+	padding: 0 0 0 1em;
+	border: 0;
+	border-left: 3px solid currentColor;
+	border-left-color: color-mix(in srgb, currentColor 30%, transparent);
+	background: none;
+	font-style: normal;
+	quotes: none;
+}
+
+.random-scripture .random-scripture__quote::before,
+.random-scripture .random-scripture__quote::after {
+	content: none;
+}
+
+.random-scripture .random-scripture__text {
+	margin: 0 0 0.5em;
+	font-size: 1.125em;
+	line-height: 1.55;
+}
+
+.random-scripture .random-scripture__ref {
+	margin: 0;
+	font-size: 0.875em;
+	font-weight: 600;
+}
+
+.random-scripture .random-scripture__tr {
+	font-weight: 400;
+}
+
+.random-scripture .random-scripture__credit {
+	margin: 0.6em 0 0 calc(1em + 3px);
+	font-size: 0.8125em;
+}

@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "random-scripture/verse",
+	"version": "1.0.0",
+	"title": "Bible Verse (Random Scripture)",
+	"category": "widgets",
+	"icon": "book-alt",
+	"description": "The verse of the day, a random Bible verse, or a verse on a topic, from Random Scripture.",
+	"keywords": [ "bible", "verse", "scripture", "verse of the day", "devotional" ],
+	"textdomain": "random-scripture-bible-verse-of-the-day",
+	"attributes": {
+		"mode": {
+			"type": "string",
+			"enum": [ "today", "random", "topic" ],
+			"default": "today"
+		},
+		"topic": {
+			"type": "string",
+			"default": "hope"
+		},
+		"translation": {
+			"type": "string",
+			"enum": [ "bsb", "kjv", "web" ],
+			"default": "bsb"
+		}
+	},
+	"supports": {
+		"html": false,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true
+		}
+	},
+	"editorScript": "file:./editor.js",
+	"editorStyle": "random-scripture",
+	"render": "file:./render.php"
+}
